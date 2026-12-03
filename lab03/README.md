@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Phirawat Kanjananuchit |
+| **Nickname** | Flow |
+| **Student ID** | 692115033 |
 | **Section** | 701 |
 
 ## How to run
@@ -26,8 +26,8 @@ _Add a screenshot of your page with the weather line: save it as `screenshot.png
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
+I learned how to use fetch and async/await to get data from an API. I also learned how to use Promise.all to run requests at the same time and how to display loading and error messages.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+I used ChatGPT to explain fetch, async/await, and Promise.all, and troubleshoot some errors.
