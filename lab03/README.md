@@ -20,8 +20,6 @@ npm run broken   # the API returns 500 → you should see your error message
 
 ## Screenshot
 
-_Add a screenshot of your page with the weather line: save it as `screenshot.png` in lab03 and it shows here._
-
 ![My Kad Café page](screenshot.png)
 
 ## What I learned today
