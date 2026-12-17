@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | Phirawat Kanjananuchit |
+| **Nickname** | Flow |
+| **Student ID** | 692115033 |
 | **Section** | 701 |
 
 ## How to run
@@ -22,18 +22,24 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 | Request | Answer |
 |---|---|
 | `GET /api/shop` | 200, the shop |
-| _add one row for each of your routes_ | |
+| `GET /api/hello` | 200, hello message |
+| `GET /api/menu` | 200, all menu items |
+| `GET /api/menu?category=drink` | 200, all menu items filtered by category |
+| `GET /api/menu/:id` | 200, menu item; 404 if not found |
+| `POST /api/orders` | 201, create a new order; 400 if input in invalid |
+| `GET /api/orders` | 200, all orders |
+| `DELETE /api/orders/:id` | 204, deletes an order; 404 if not found |
+| `Any other /api route` | 404, route not found |
+
 
 ## Screenshot
-
-_Order two items on your page and take a screenshot: save it as `screenshot.png` in lab04 and it shows here._
 
 ![My Kad Café order page](screenshot.png)
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: what is the difference between 400 and 404? Why are your orders gone after a restart?_
+A 400 status code means the request contains invalid data, while a 404 status code means the requested resource or route cannot be found.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+I used ChatGPT to help troubleshoot PowerShell API requests, and understand HTTP response status codes.
